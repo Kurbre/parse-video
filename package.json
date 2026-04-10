@@ -1,0 +1,39 @@
+{
+  "name": "tt-web",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@types/json2csv": "^5.0.7",
+    "@types/react-csv": "^1.1.10",
+    "axios": "^1.14.0",
+    "dotenv": "^17.4.1",
+    "json2csv": "^6.0.0-alpha.2",
+    "prop-types": "^15.8.1",
+    "react": "^19.2.4",
+    "react-csv": "^2.2.2",
+    "react-dom": "^19.2.4",
+    "react-hook-form": "^7.72.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.4",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.1",
+    "eslint": "^9.39.4",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.5.2",
+    "firebase-tools": "^15.13.0",
+    "globals": "^17.4.0",
+    "prettier": "^3.8.1",
+    "typescript": "~6.0.2",
+    "typescript-eslint": "^8.58.0",
+    "vite": "^8.0.4"
+  }
+}

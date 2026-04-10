@@ -1,0 +1,220 @@
+/* Заголовок */
+h2 {
+	color: var(--text-h);
+	font-family: var(--heading);
+	font-size: 2rem;
+	font-weight: 800;
+	letter-spacing: -0.5px;
+	margin: 1rem 0;
+}
+
+/* Форма */
+.form {
+	width: 100%;
+	max-width: 500px; /* Ограничим ширину для лучшего восприятия */
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	padding: 30px;
+	background: var(--social-bg);
+	border: 1px solid var(--border);
+	border-radius: 24px;
+	backdrop-filter: blur(10px);
+	box-shadow: var(--shadow);
+}
+
+/* Поля ввода */
+.form input {
+	width: 100%; /* Занимает всю ширину родителя */
+	padding: 16px 20px;
+	border: 2px solid transparent;
+	border-radius: 14px;
+	background: var(--bg);
+	color: var(--text-h);
+	font-size: 16px;
+	font-family: var(--sans);
+	box-sizing: border-box;
+	box-shadow: var(--shadow);
+	transition: all 0.2s ease;
+	outline: none;
+}
+
+.form input:focus {
+	border-color: var(--accent);
+	box-shadow: 0 0 0 4px var(--accent-bg);
+	transform: translateY(-2px);
+}
+
+.form input::placeholder {
+	color: var(--text);
+	opacity: 0.6;
+}
+
+/* Контейнер для кнопок */
+.form-actions {
+	margin-top: 10px;
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+/* Кнопки */
+button {
+	width: 100%;
+	padding: 16px;
+	border: none;
+	border-radius: 14px;
+	font-size: 18px;
+	font-weight: 600;
+	cursor: pointer;
+	transition: all 0.2s ease-in-out;
+	font-family: var(--sans);
+}
+
+/* Основная кнопка (Выполнить) */
+button[type='submit'] {
+	background: var(--accent);
+	color: #fff;
+	box-shadow: 0 4px 15px var(--accent-border);
+}
+
+button[type='submit']:hover:not(:disabled) {
+	filter: brightness(1.1);
+	transform: scale(1.01);
+	box-shadow: 0 6px 20px var(--accent-border);
+}
+
+button[type='submit']:active:not(:disabled) {
+	transform: translateY(0);
+}
+
+button:disabled {
+	opacity: 0.6;
+	cursor: not-allowed;
+	filter: grayscale(0.5);
+}
+
+/* Стили для ссылки скачивания (CSVLink) */
+.download-button {
+	display: block;
+	text-align: center;
+	padding: 16px;
+	background: var(--accent-bg);
+	color: var(--accent);
+	border: 1px dashed var(--accent-border);
+	border-radius: 14px;
+	text-decoration: none;
+	font-weight: 600;
+	transition: all 0.2s ease-in-out;
+}
+
+.download-button:hover {
+	background: var(--accent);
+	color: #fff;
+}
+
+/* Лоадер и прогресс */
+.loader {
+	font-size: 14px;
+	color: var(--accent);
+	font-weight: 500;
+	padding: 10px;
+	background: var(--accent-bg);
+	border-radius: 10px;
+	animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+	0% {
+		opacity: 0.6;
+	}
+	50% {
+		opacity: 1;
+	}
+	100% {
+		opacity: 0.6;
+	}
+}
+
+/* Адаптивность для мобилок */
+@media (max-width: 480px) {
+	#root {
+		padding: 20px 10px;
+	}
+
+	.form {
+		padding: 20px;
+		gap: 15px;
+		border-radius: 20px;
+	}
+
+	h2 {
+		font-size: 1.5rem;
+	}
+
+	button {
+		font-size: 16px;
+	}
+}
+
+h2 {
+	text-align: center;
+}
+
+.error {
+	font-size: 16px;
+	color: rgb(209, 60, 60);
+	text-align: center;
+}
+
+.progress {
+	text-align: center;
+}
+
+.header {
+	display: flex;
+	gap: 20px;
+	border-bottom: 1px solid #494949;
+	padding-bottom: 20px;
+}
+
+.header__button_reddit {
+	background-color: #d93900;
+}
+
+.header__button_reddit:not(:disabled):hover {
+	filter: brightness(1.1);
+	box-shadow: 0 3px 5px #ca4211;
+}
+
+.header__button_tiktok {
+	background-color: #343333;
+}
+
+.header__button_tiktok:not(:disabled):hover {
+	filter: brightness(1.1);
+	box-shadow: 0 3px 5px #2f2f2f;
+}
+
+.header__button_tiktok.active,
+.header__button_reddit.active {
+	transform: scale(1.1);
+}
+
+.checkbox {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.checkbox > input {
+	width: 20px;
+	height: 20px;
+	outline: none;
+}
+
+.checkbox > input:focus {
+	border-color: none;
+	box-shadow: none;
+	transform: translateY(0);
+}
